@@ -1,0 +1,4 @@
+pytest>=8
+# install the one you use:
+anthropic>=0.40
+# google-genai>=1.0

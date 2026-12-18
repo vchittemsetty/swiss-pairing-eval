@@ -1,0 +1,2143 @@
+{
+ "source": "CPR Knights Scholastic & USCF tournament, Dec 2026 (all player names replaced with made-up names)",
+ "sections": {
+  "Beginners1": {
+   "players": [
+    {
+     "id": "R-0230A97CF6",
+     "name": "Rohan Lake",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-08E4593CFE",
+     "name": "Omar Rivers",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-168D601CD3",
+     "name": "Ruby Joshi",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-2DFA24D959",
+     "name": "Wren Lake",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-31FACC236E",
+     "name": "Zoe Upton",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-5989C28574",
+     "name": "Ruby Drake",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-5A078DA492",
+     "name": "Pranav Vega",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-673905B027",
+     "name": "Isaac Hayes",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-687B4DB39D",
+     "name": "Zane Keller",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-68A9F77792",
+     "name": "Nico Iyer",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-698CB3249E",
+     "name": "Gia Vale",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-81DC355CAF",
+     "name": "Grace Marsh",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-918AF3FF83",
+     "name": "Faye Garner",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-A15903A334",
+     "name": "Reid Garner",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-A1AB3F81EF",
+     "name": "Nia Noble",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-A7A27694CC",
+     "name": "Freya Rivers",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-B255EB359E",
+     "name": "Victor Calloway",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-B3CE4F523E",
+     "name": "Ruby Jensen",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-C6E7068F70",
+     "name": "Mason Thorne",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-CCCD129E8B",
+     "name": "Oscar Brooks",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-D2A8DDB3D3",
+     "name": "Beau Winslow",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-DBD9E27C9C",
+     "name": "Una Foster",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": ""
+    },
+    {
+     "id": "R-FC4F33C6E5",
+     "name": "Una Lang",
+     "rating": 400,
+     "section": "Beginners1",
+     "team": "FCA Bentonville"
+    }
+   ],
+   "games": [
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 0,
+     "white": "R-81DC355CAF",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 1,
+     "white": "R-68A9F77792",
+     "black": "R-A7A27694CC",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 2,
+     "white": "R-5A078DA492",
+     "black": "R-B255EB359E",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 3,
+     "white": "R-A15903A334",
+     "black": "R-31FACC236E",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 4,
+     "white": "R-5989C28574",
+     "black": "R-673905B027",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 5,
+     "white": "R-B3CE4F523E",
+     "black": "R-0230A97CF6",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 6,
+     "white": "R-C6E7068F70",
+     "black": "R-08E4593CFE",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 7,
+     "white": "R-DBD9E27C9C",
+     "black": "R-CCCD129E8B",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 8,
+     "white": "R-FC4F33C6E5",
+     "black": "R-687B4DB39D",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 9,
+     "white": "R-A1AB3F81EF",
+     "black": "R-D2A8DDB3D3",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 10,
+     "white": "R-168D601CD3",
+     "black": "R-2DFA24D959",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 1,
+     "board": 11,
+     "white": "R-918AF3FF83",
+     "black": "R-698CB3249E",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 0,
+     "white": "R-698CB3249E",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 1,
+     "white": "R-A7A27694CC",
+     "black": "R-A15903A334",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 2,
+     "white": "R-5A078DA492",
+     "black": "R-DBD9E27C9C",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 3,
+     "white": "R-687B4DB39D",
+     "black": "R-5989C28574",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 4,
+     "white": "R-0230A97CF6",
+     "black": "R-A1AB3F81EF",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 5,
+     "white": "R-2DFA24D959",
+     "black": "R-C6E7068F70",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 6,
+     "white": "R-81DC355CAF",
+     "black": "R-918AF3FF83",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 7,
+     "white": "R-31FACC236E",
+     "black": "R-68A9F77792",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 8,
+     "white": "R-B255EB359E",
+     "black": "R-CCCD129E8B",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 9,
+     "white": "R-673905B027",
+     "black": "R-FC4F33C6E5",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 10,
+     "white": "R-D2A8DDB3D3",
+     "black": "R-B3CE4F523E",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 2,
+     "board": 11,
+     "white": "R-08E4593CFE",
+     "black": "R-168D601CD3",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 0,
+     "white": "R-08E4593CFE",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 1,
+     "white": "R-A15903A334",
+     "black": "R-0230A97CF6",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 2,
+     "white": "R-DBD9E27C9C",
+     "black": "R-C6E7068F70",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 3,
+     "white": "R-5989C28574",
+     "black": "R-81DC355CAF",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 4,
+     "white": "R-31FACC236E",
+     "black": "R-687B4DB39D",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 5,
+     "white": "R-CCCD129E8B",
+     "black": "R-A1AB3F81EF",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 6,
+     "white": "R-FC4F33C6E5",
+     "black": "R-2DFA24D959",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 7,
+     "white": "R-918AF3FF83",
+     "black": "R-D2A8DDB3D3",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 8,
+     "white": "R-168D601CD3",
+     "black": "R-A7A27694CC",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 9,
+     "white": "R-698CB3249E",
+     "black": "R-5A078DA492",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 10,
+     "white": "R-68A9F77792",
+     "black": "R-673905B027",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 3,
+     "board": 11,
+     "white": "R-B3CE4F523E",
+     "black": "R-B255EB359E",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 0,
+     "white": "R-673905B027",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 1,
+     "white": "R-DBD9E27C9C",
+     "black": "R-A15903A334",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 2,
+     "white": "R-A1AB3F81EF",
+     "black": "R-81DC355CAF",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 3,
+     "white": "R-2DFA24D959",
+     "black": "R-5A078DA492",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 4,
+     "white": "R-5989C28574",
+     "black": "R-918AF3FF83",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 5,
+     "white": "R-A7A27694CC",
+     "black": "R-0230A97CF6",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 6,
+     "white": "R-C6E7068F70",
+     "black": "R-687B4DB39D",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 7,
+     "white": "R-B3CE4F523E",
+     "black": "R-31FACC236E",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 8,
+     "white": "R-FC4F33C6E5",
+     "black": "R-68A9F77792",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 9,
+     "white": "R-D2A8DDB3D3",
+     "black": "R-08E4593CFE",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 10,
+     "white": "R-CCCD129E8B",
+     "black": "R-168D601CD3",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners1",
+     "round": 4,
+     "board": 11,
+     "white": "R-B255EB359E",
+     "black": "R-698CB3249E",
+     "result": "0-1"
+    }
+   ]
+  },
+  "Beginners2": {
+   "players": [
+    {
+     "id": "R-00A9FEBB4F",
+     "name": "Tara Irwin",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "Willowbrook Elementary"
+    },
+    {
+     "id": "R-0AA789D2E2",
+     "name": "Meera Garner",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-0B8CF05539",
+     "name": "Gavin Park",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-0CCEDA4510",
+     "name": "Reid Crane",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-11848397F4",
+     "name": "Xander Vale",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-1ABEDDC7ED",
+     "name": "Kabir Vale",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-2C9334A4D2",
+     "name": "Theo Oakes",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-4B1867807E",
+     "name": "Bianca Lister",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-61830D2D2E",
+     "name": "Hana Birch",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-64CE1FE9B3",
+     "name": "Ethan Dorsey",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-680C449831",
+     "name": "Kabir Lang",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-81D6D26D28",
+     "name": "Max Radley",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-89B5583FDA",
+     "name": "Yara Rowe",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-89C61E3D98",
+     "name": "Gavin Jensen",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-9619FA646D",
+     "name": "Rhea Hayes",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-9AB3248F46",
+     "name": "Victor Gable",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-9B1A2D9C39",
+     "name": "Henry Hale",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-AE8E7E0114",
+     "name": "Isaac Ashford",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-B680B4D919",
+     "name": "Max Merritt",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-C084A6FDF1",
+     "name": "Yusuf Hill",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-CE2D798011",
+     "name": "Max Lake",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": ""
+    },
+    {
+     "id": "R-EA1D65E624",
+     "name": "Gia West",
+     "rating": 400,
+     "section": "Beginners2",
+     "team": "FCA Bentonville"
+    }
+   ],
+   "games": [
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 0,
+     "white": "R-C084A6FDF1",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 12,
+     "white": "R-89C61E3D98",
+     "black": "R-680C449831",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 13,
+     "white": "R-0AA789D2E2",
+     "black": "R-4B1867807E",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 14,
+     "white": "R-AE8E7E0114",
+     "black": "R-61830D2D2E",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 15,
+     "white": "R-B680B4D919",
+     "black": "R-11848397F4",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 16,
+     "white": "R-00A9FEBB4F",
+     "black": "R-EA1D65E624",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 17,
+     "white": "R-0B8CF05539",
+     "black": "R-9AB3248F46",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 18,
+     "white": "R-9619FA646D",
+     "black": "R-89B5583FDA",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 19,
+     "white": "R-CE2D798011",
+     "black": "R-2C9334A4D2",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 20,
+     "white": "R-64CE1FE9B3",
+     "black": "R-9B1A2D9C39",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 1,
+     "board": 21,
+     "white": "R-81D6D26D28",
+     "black": "R-0CCEDA4510",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 12,
+     "white": "R-61830D2D2E",
+     "black": "R-89C61E3D98",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 13,
+     "white": "R-11848397F4",
+     "black": "R-EA1D65E624",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 14,
+     "white": "R-9AB3248F46",
+     "black": "R-89B5583FDA",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 15,
+     "white": "R-2C9334A4D2",
+     "black": "R-9B1A2D9C39",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 16,
+     "white": "R-81D6D26D28",
+     "black": "R-0AA789D2E2",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 17,
+     "white": "R-1ABEDDC7ED",
+     "black": "R-C084A6FDF1",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 18,
+     "white": "R-4B1867807E",
+     "black": "R-0CCEDA4510",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 19,
+     "white": "R-680C449831",
+     "black": "R-AE8E7E0114",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 20,
+     "white": "R-B680B4D919",
+     "black": "R-00A9FEBB4F",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 21,
+     "white": "R-0B8CF05539",
+     "black": "R-9619FA646D",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "Beginners2",
+     "round": 2,
+     "board": 22,
+     "white": "R-CE2D798011",
+     "black": "R-64CE1FE9B3",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 12,
+     "white": "R-9B1A2D9C39",
+     "black": "R-89C61E3D98",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 13,
+     "white": "R-11848397F4",
+     "black": "R-81D6D26D28",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 14,
+     "white": "R-89B5583FDA",
+     "black": "R-C084A6FDF1",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 15,
+     "white": "R-680C449831",
+     "black": "R-4B1867807E",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 16,
+     "white": "R-00A9FEBB4F",
+     "black": "R-0AA789D2E2",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 17,
+     "white": "R-61830D2D2E",
+     "black": "R-9AB3248F46",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 18,
+     "white": "R-EA1D65E624",
+     "black": "R-2C9334A4D2",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 19,
+     "white": "R-9619FA646D",
+     "black": "R-64CE1FE9B3",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 20,
+     "white": "R-0CCEDA4510",
+     "black": "R-1ABEDDC7ED",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 3,
+     "board": 21,
+     "white": "R-AE8E7E0114",
+     "black": "R-B680B4D919",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 12,
+     "white": "R-C084A6FDF1",
+     "black": "R-89C61E3D98",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 13,
+     "white": "R-9B1A2D9C39",
+     "black": "R-11848397F4",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 14,
+     "white": "R-2C9334A4D2",
+     "black": "R-81D6D26D28",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 15,
+     "white": "R-0AA789D2E2",
+     "black": "R-680C449831",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 16,
+     "white": "R-89B5583FDA",
+     "black": "R-61830D2D2E",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 17,
+     "white": "R-9AB3248F46",
+     "black": "R-9619FA646D",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 18,
+     "white": "R-4B1867807E",
+     "black": "R-00A9FEBB4F",
+     "result": "0-1"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 19,
+     "white": "R-0CCEDA4510",
+     "black": "R-AE8E7E0114",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 20,
+     "white": "R-64CE1FE9B3",
+     "black": "R-EA1D65E624",
+     "result": "1-0"
+    },
+    {
+     "section": "Beginners2",
+     "round": 4,
+     "board": 21,
+     "white": "R-1ABEDDC7ED",
+     "black": "R-B680B4D919",
+     "result": "0-1"
+    }
+   ]
+  },
+  "Intermediate1": {
+   "players": [
+    {
+     "id": "R-0C4F76B3C4",
+     "name": "Kai Marsh",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": "Haashall academy"
+    },
+    {
+     "id": "R-18DB39ACCA",
+     "name": "Sana Sloan",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-2688D6390E",
+     "name": "Wade Park",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-31ED83DC9A",
+     "name": "Faye Sloan",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": ""
+    },
+    {
+     "id": "R-4AF62622BA",
+     "name": "Theo Banks",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": ""
+    },
+    {
+     "id": "R-524D73E27E",
+     "name": "Grace Winslow",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-6119100902",
+     "name": "Dev Yates",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": ""
+    },
+    {
+     "id": "R-91B3FFCCE4",
+     "name": "Beau Zhou",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": ""
+    },
+    {
+     "id": "R-99C8D74A82",
+     "name": "Aiden Quill",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-B3F30A7584",
+     "name": "Grace Vale",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": ""
+    },
+    {
+     "id": "R-E2C3E2675D",
+     "name": "Hugo Fields",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-EEE5E75EB6",
+     "name": "Kira Grove",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": "Haashall academy"
+    },
+    {
+     "id": "R-F01F2028B9",
+     "name": "Jonah Hill",
+     "rating": 800,
+     "section": "Intermediate1",
+     "team": "FCA Bentonville"
+    }
+   ],
+   "games": [
+    {
+     "section": "Intermediate1",
+     "round": 1,
+     "board": 0,
+     "white": "R-0C4F76B3C4",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 1,
+     "board": 22,
+     "white": "R-E2C3E2675D",
+     "black": "R-F01F2028B9",
+     "result": "0-1"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 1,
+     "board": 23,
+     "white": "R-2688D6390E",
+     "black": "R-524D73E27E",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 1,
+     "board": 24,
+     "white": "R-18DB39ACCA",
+     "black": "R-31ED83DC9A",
+     "result": "0-1"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 1,
+     "board": 25,
+     "white": "R-99C8D74A82",
+     "black": "R-6119100902",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 1,
+     "board": 26,
+     "white": "R-EEE5E75EB6",
+     "black": "R-4AF62622BA",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 1,
+     "board": 27,
+     "white": "R-B3F30A7584",
+     "black": "R-91B3FFCCE4",
+     "result": "0-1"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 2,
+     "board": 0,
+     "white": "R-B3F30A7584",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 2,
+     "board": 23,
+     "white": "R-2688D6390E",
+     "black": "R-EEE5E75EB6",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 2,
+     "board": 24,
+     "white": "R-91B3FFCCE4",
+     "black": "R-31ED83DC9A",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 2,
+     "board": 25,
+     "white": "R-F01F2028B9",
+     "black": "R-99C8D74A82",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 2,
+     "board": 26,
+     "white": "R-0C4F76B3C4",
+     "black": "R-E2C3E2675D",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 2,
+     "board": 27,
+     "white": "R-524D73E27E",
+     "black": "R-6119100902",
+     "result": "0F-0F"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 2,
+     "board": 28,
+     "white": "R-4AF62622BA",
+     "black": "R-18DB39ACCA",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 3,
+     "board": 0,
+     "white": "R-18DB39ACCA",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 3,
+     "board": 22,
+     "white": "R-91B3FFCCE4",
+     "black": "R-2688D6390E",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 3,
+     "board": 23,
+     "white": "R-F01F2028B9",
+     "black": "R-0C4F76B3C4",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 3,
+     "board": 24,
+     "white": "R-99C8D74A82",
+     "black": "R-EEE5E75EB6",
+     "result": "0-1"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 3,
+     "board": 25,
+     "white": "R-31ED83DC9A",
+     "black": "R-4AF62622BA",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 3,
+     "board": 26,
+     "white": "R-E2C3E2675D",
+     "black": "R-B3F30A7584",
+     "result": "0-1"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 4,
+     "board": 22,
+     "white": "R-F01F2028B9",
+     "black": "R-91B3FFCCE4",
+     "result": "0-1"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 4,
+     "board": 23,
+     "white": "R-EEE5E75EB6",
+     "black": "R-31ED83DC9A",
+     "result": "1-0"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 4,
+     "board": 24,
+     "white": "R-B3F30A7584",
+     "black": "R-2688D6390E",
+     "result": "0-1"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 4,
+     "board": 25,
+     "white": "R-18DB39ACCA",
+     "black": "R-99C8D74A82",
+     "result": "0-1"
+    },
+    {
+     "section": "Intermediate1",
+     "round": 4,
+     "board": 26,
+     "white": "R-4AF62622BA",
+     "black": "R-0C4F76B3C4",
+     "result": "1-0"
+    }
+   ]
+  },
+  "USCF 700 and Above": {
+   "players": [
+    {
+     "id": "R-1764969792",
+     "name": "Priya Lowe",
+     "rating": 1793,
+     "section": "USCF 700 and Above",
+     "team": ""
+    },
+    {
+     "id": "R-1C1682B8C7",
+     "name": "Aiden Joshi",
+     "rating": 871,
+     "section": "USCF 700 and Above",
+     "team": "Bright Field Middle School"
+    },
+    {
+     "id": "R-288CE5F103",
+     "name": "Drew Zeller",
+     "rating": 726,
+     "section": "USCF 700 and Above",
+     "team": ""
+    },
+    {
+     "id": "R-320E9873DA",
+     "name": "Yara Quinlan",
+     "rating": 810,
+     "section": "USCF 700 and Above",
+     "team": "Willowbrook Elementary"
+    },
+    {
+     "id": "R-35A7FB2BBC",
+     "name": "Kabir Hayes",
+     "rating": 700,
+     "section": "USCF 700 and Above",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-36A2A84238",
+     "name": "Zane Crane",
+     "rating": 831,
+     "section": "USCF 700 and Above",
+     "team": ""
+    },
+    {
+     "id": "R-85E66E906D",
+     "name": "Ari Hill",
+     "rating": 1050,
+     "section": "USCF 700 and Above",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-9F0A016486",
+     "name": "Dylan Grove",
+     "rating": 1020,
+     "section": "USCF 700 and Above",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-A7E3913196",
+     "name": "Nia Fields",
+     "rating": 1566,
+     "section": "USCF 700 and Above",
+     "team": ""
+    },
+    {
+     "id": "R-C08D493A3E",
+     "name": "Mason Irwin",
+     "rating": 901,
+     "section": "USCF 700 and Above",
+     "team": ""
+    },
+    {
+     "id": "R-C70E0CD326",
+     "name": "Esha Foster",
+     "rating": 1080,
+     "section": "USCF 700 and Above",
+     "team": ""
+    },
+    {
+     "id": "R-EE2DE33D07",
+     "name": "Ella Fields",
+     "rating": 1012,
+     "section": "USCF 700 and Above",
+     "team": "CMK-iCode"
+    },
+    {
+     "id": "R-F16230374C",
+     "name": "Grace Keller",
+     "rating": 1196,
+     "section": "USCF 700 and Above",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-F2CA594574",
+     "name": "Ruby Fields",
+     "rating": 943,
+     "section": "USCF 700 and Above",
+     "team": ""
+    },
+    {
+     "id": "R-F2D194538F",
+     "name": "Caleb Arora",
+     "rating": 915,
+     "section": "USCF 700 and Above",
+     "team": ""
+    },
+    {
+     "id": "R-F40D0D4A6D",
+     "name": "Hana Cross",
+     "rating": 787,
+     "section": "USCF 700 and Above",
+     "team": "FCA Bentonville"
+    }
+   ],
+   "games": [
+    {
+     "section": "USCF 700 and Above",
+     "round": 1,
+     "board": 37,
+     "white": "R-1764969792",
+     "black": "R-C08D493A3E",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 1,
+     "board": 38,
+     "white": "R-1C1682B8C7",
+     "black": "R-F16230374C",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 1,
+     "board": 39,
+     "white": "R-C70E0CD326",
+     "black": "R-36A2A84238",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 1,
+     "board": 40,
+     "white": "R-F40D0D4A6D",
+     "black": "R-85E66E906D",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 1,
+     "board": 41,
+     "white": "R-9F0A016486",
+     "black": "R-288CE5F103",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 1,
+     "board": 42,
+     "white": "R-35A7FB2BBC",
+     "black": "R-EE2DE33D07",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 1,
+     "board": 43,
+     "white": "R-F2CA594574",
+     "black": "R-320E9873DA",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 1,
+     "board": 44,
+     "white": "R-A7E3913196",
+     "black": "R-F2D194538F",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 2,
+     "board": 38,
+     "white": "R-F2CA594574",
+     "black": "R-1764969792",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 2,
+     "board": 39,
+     "white": "R-F16230374C",
+     "black": "R-36A2A84238",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 2,
+     "board": 40,
+     "white": "R-85E66E906D",
+     "black": "R-288CE5F103",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 2,
+     "board": 41,
+     "white": "R-EE2DE33D07",
+     "black": "R-A7E3913196",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 2,
+     "board": 42,
+     "white": "R-1C1682B8C7",
+     "black": "R-C70E0CD326",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 2,
+     "board": 43,
+     "white": "R-F40D0D4A6D",
+     "black": "R-9F0A016486",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 2,
+     "board": 44,
+     "white": "R-F2D194538F",
+     "black": "R-35A7FB2BBC",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 2,
+     "board": 45,
+     "white": "R-C08D493A3E",
+     "black": "R-320E9873DA",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 3,
+     "board": 36,
+     "white": "R-1764969792",
+     "black": "R-F16230374C",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 3,
+     "board": 37,
+     "white": "R-A7E3913196",
+     "black": "R-85E66E906D",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 3,
+     "board": 38,
+     "white": "R-288CE5F103",
+     "black": "R-EE2DE33D07",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 3,
+     "board": 39,
+     "white": "R-36A2A84238",
+     "black": "R-9F0A016486",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 3,
+     "board": 40,
+     "white": "R-35A7FB2BBC",
+     "black": "R-F2CA594574",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 3,
+     "board": 41,
+     "white": "R-320E9873DA",
+     "black": "R-1C1682B8C7",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 3,
+     "board": 42,
+     "white": "R-C70E0CD326",
+     "black": "R-C08D493A3E",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 3,
+     "board": 43,
+     "white": "R-F2D194538F",
+     "black": "R-F40D0D4A6D",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 4,
+     "board": 0,
+     "white": "R-C70E0CD326",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 4,
+     "board": 35,
+     "white": "R-A7E3913196",
+     "black": "R-1764969792",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 4,
+     "board": 36,
+     "white": "R-F16230374C",
+     "black": "R-288CE5F103",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 4,
+     "board": 37,
+     "white": "R-F2CA594574",
+     "black": "R-1C1682B8C7",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 4,
+     "board": 38,
+     "white": "R-9F0A016486",
+     "black": "R-85E66E906D",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 4,
+     "board": 39,
+     "white": "R-C08D493A3E",
+     "black": "R-36A2A84238",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 4,
+     "board": 40,
+     "white": "R-F40D0D4A6D",
+     "black": "R-35A7FB2BBC",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF 700 and Above",
+     "round": 4,
+     "board": 41,
+     "white": "R-320E9873DA",
+     "black": "R-F2D194538F",
+     "result": "1/2-1/2"
+    }
+   ]
+  },
+  "USCF Under 700": {
+   "players": [
+    {
+     "id": "R-01283D87C4",
+     "name": "Lila Orton",
+     "rating": 400,
+     "section": "USCF Under 700",
+     "team": ""
+    },
+    {
+     "id": "R-048EB3AC0F",
+     "name": "Rosa Jensen",
+     "rating": 0,
+     "section": "USCF Under 700",
+     "team": ""
+    },
+    {
+     "id": "R-0E2EE0D5B8",
+     "name": "Meera Vega",
+     "rating": 1019,
+     "section": "USCF Under 700",
+     "team": "Haashall academy"
+    },
+    {
+     "id": "R-25E6B22362",
+     "name": "Faye Stone",
+     "rating": 400,
+     "section": "USCF Under 700",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-35F2ACE63B",
+     "name": "Meera Pryor",
+     "rating": 635,
+     "section": "USCF Under 700",
+     "team": ""
+    },
+    {
+     "id": "R-466ABDB9D3",
+     "name": "Uma Pryor",
+     "rating": 255,
+     "section": "USCF Under 700",
+     "team": ""
+    },
+    {
+     "id": "R-4A4F9ADEF3",
+     "name": "Tanvi Dawson",
+     "rating": 789,
+     "section": "USCF Under 700",
+     "team": ""
+    },
+    {
+     "id": "R-5205298945",
+     "name": "Cora Brooks",
+     "rating": 0,
+     "section": "USCF Under 700",
+     "team": "CPR"
+    },
+    {
+     "id": "R-6CB9C8685F",
+     "name": "Ezra Rao",
+     "rating": 161,
+     "section": "USCF Under 700",
+     "team": ""
+    },
+    {
+     "id": "R-6E587D2B4D",
+     "name": "Wade Cross",
+     "rating": 400,
+     "section": "USCF Under 700",
+     "team": ""
+    },
+    {
+     "id": "R-72EA32F291",
+     "name": "Dylan Hale",
+     "rating": 105,
+     "section": "USCF Under 700",
+     "team": ""
+    },
+    {
+     "id": "R-7DC7AFE0DD",
+     "name": "Mason Lister",
+     "rating": 0,
+     "section": "USCF Under 700",
+     "team": "CPR"
+    },
+    {
+     "id": "R-843D3DA370",
+     "name": "Oscar Dawson",
+     "rating": 507,
+     "section": "USCF Under 700",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-8978F117D9",
+     "name": "Zane Brooks",
+     "rating": 530,
+     "section": "USCF Under 700",
+     "team": "FCA rogers"
+    },
+    {
+     "id": "R-8E6CAF1113",
+     "name": "Tara Nash",
+     "rating": 0,
+     "section": "USCF Under 700",
+     "team": "CPR"
+    },
+    {
+     "id": "R-CE804B9D0B",
+     "name": "Neel Birch",
+     "rating": 921,
+     "section": "USCF Under 700",
+     "team": "FCA Bentonville"
+    },
+    {
+     "id": "R-CEEB9C76A5",
+     "name": "Rhea Zhou",
+     "rating": 898,
+     "section": "USCF Under 700",
+     "team": "Willowbrook Elementary"
+    },
+    {
+     "id": "R-F902EAB306",
+     "name": "Kabir Foster",
+     "rating": 0,
+     "section": "USCF Under 700",
+     "team": ""
+    }
+   ],
+   "games": [
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 28,
+     "white": "R-0E2EE0D5B8",
+     "black": "R-4A4F9ADEF3",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 29,
+     "white": "R-6E587D2B4D",
+     "black": "R-CE804B9D0B",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 30,
+     "white": "R-CEEB9C76A5",
+     "black": "R-01283D87C4",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 31,
+     "white": "R-8E6CAF1113",
+     "black": "R-35F2ACE63B",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 32,
+     "white": "R-8978F117D9",
+     "black": "R-5205298945",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 33,
+     "white": "R-466ABDB9D3",
+     "black": "R-F902EAB306",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 34,
+     "white": "R-048EB3AC0F",
+     "black": "R-6CB9C8685F",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 35,
+     "white": "R-72EA32F291",
+     "black": "R-843D3DA370",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 1,
+     "board": 36,
+     "white": "R-25E6B22362",
+     "black": "R-7DC7AFE0DD",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 29,
+     "white": "R-048EB3AC0F",
+     "black": "R-0E2EE0D5B8",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 30,
+     "white": "R-CE804B9D0B",
+     "black": "R-843D3DA370",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 31,
+     "white": "R-5205298945",
+     "black": "R-CEEB9C76A5",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 32,
+     "white": "R-F902EAB306",
+     "black": "R-7DC7AFE0DD",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 33,
+     "white": "R-35F2ACE63B",
+     "black": "R-8978F117D9",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 34,
+     "white": "R-25E6B22362",
+     "black": "R-8E6CAF1113",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 35,
+     "white": "R-4A4F9ADEF3",
+     "black": "R-466ABDB9D3",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 36,
+     "white": "R-6CB9C8685F",
+     "black": "R-6E587D2B4D",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 2,
+     "board": 37,
+     "white": "R-01283D87C4",
+     "black": "R-72EA32F291",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 27,
+     "white": "R-F902EAB306",
+     "black": "R-CE804B9D0B",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 28,
+     "white": "R-CEEB9C76A5",
+     "black": "R-048EB3AC0F",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 29,
+     "white": "R-0E2EE0D5B8",
+     "black": "R-35F2ACE63B",
+     "result": "1/2-1/2"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 30,
+     "white": "R-843D3DA370",
+     "black": "R-6E587D2B4D",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 31,
+     "white": "R-01283D87C4",
+     "black": "R-25E6B22362",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 32,
+     "white": "R-5205298945",
+     "black": "R-4A4F9ADEF3",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 33,
+     "white": "R-7DC7AFE0DD",
+     "black": "R-8E6CAF1113",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 34,
+     "white": "R-8978F117D9",
+     "black": "R-6CB9C8685F",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 3,
+     "board": 35,
+     "white": "R-466ABDB9D3",
+     "black": "R-72EA32F291",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 0,
+     "white": "R-72EA32F291",
+     "black": null,
+     "result": "BYE"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 27,
+     "white": "R-CE804B9D0B",
+     "black": "R-048EB3AC0F",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 28,
+     "white": "R-25E6B22362",
+     "black": "R-CEEB9C76A5",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 29,
+     "white": "R-35F2ACE63B",
+     "black": "R-4A4F9ADEF3",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 30,
+     "white": "R-6E587D2B4D",
+     "black": "R-F902EAB306",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 31,
+     "white": "R-8E6CAF1113",
+     "black": "R-0E2EE0D5B8",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 32,
+     "white": "R-466ABDB9D3",
+     "black": "R-8978F117D9",
+     "result": "0-1"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 33,
+     "white": "R-843D3DA370",
+     "black": "R-5205298945",
+     "result": "1-0"
+    },
+    {
+     "section": "USCF Under 700",
+     "round": 4,
+     "board": 34,
+     "white": "R-6CB9C8685F",
+     "black": "R-7DC7AFE0DD",
+     "result": "0-1"
+    }
+   ]
+  }
+ }
+}
